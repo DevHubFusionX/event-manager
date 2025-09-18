@@ -1,0 +1,24 @@
+{
+  "name": "eventhub",
+  "version": "1.0.0",
+  "description": "Event Management Web App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js",
+    "seed-admin": "node seed-admin.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "bcrypt": "^5.1.0",
+    "express-session": "^1.17.3",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "concurrently": "^8.2.2"
+  }
+}

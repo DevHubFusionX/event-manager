@@ -1,0 +1,17 @@
+# Environment variables
+
+# Data files
+data/
+
+# Uploads
+uploads/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+.vercel
+config.bat
+node_modules
